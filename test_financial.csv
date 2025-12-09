@@ -1,0 +1,21 @@
+txn_id,timestamp,value,type,merchant_name,region,customer_id,status
+TXN001,2025-01-15 09:30:00,150.00,Purchase,Starbucks,West,CUST001,Completed
+TXN002,2025-01-15 10:45:00,2500.00,Transfer,Chase Bank,East,CUST002,Completed
+TXN003,2025-01-16 14:20:00,75.50,Purchase,McDonald's,Central,CUST003,Completed
+TXN004,2025-01-16 16:30:00,1200.00,Purchase,Best Buy,West,CUST001,Completed
+TXN005,2025-01-17 08:15:00,45.99,Purchase,Target,South,CUST004,Completed
+TXN006,2025-01-18 11:00:00,3200.00,Purchase,Walmart,North,CUST005,Completed
+TXN007,2025-01-18 13:45:00,89.99,Subscription,Netflix,West,CUST002,Completed
+TXN008,2025-01-19 09:30:00,450.00,Purchase,Delta Airlines,East,CUST006,Completed
+TXN009,2025-01-20 15:20:00,175.50,Purchase,Target,Central,CUST003,Completed
+TXN010,2025-01-21 10:10:00,5000.00,Transfer,Bank of America,South,CUST007,Completed
+TXN011,2025-01-22 12:30:00,220.00,Purchase,Chipotle,West,CUST001,Completed
+TXN012,2025-01-23 14:45:00,1800.00,Purchase,Apple Store,West,CUST008,Completed
+TXN013,2025-01-24 16:00:00,95.00,Purchase,Nike,North,CUST004,Completed
+TXN014,2025-01-25 09:15:00,320.50,Purchase,Whole Foods,East,CUST009,Completed
+TXN015,2025-01-26 11:30:00,150.00,Subscription,Disney+,Central,CUST002,Completed
+TXN016,2025-01-27 13:45:00,4500.00,Purchase,Samsung,South,CUST010,Completed
+TXN017,2025-01-28 15:20:00,67.80,Purchase,Subway,West,CUST005,Completed
+TXN018,2025-01-29 10:30:00,890.00,Purchase,United Airlines,North,CUST011,Completed
+TXN019,2025-01-30 12:00:00,1250.00,Purchase,Costco,East,CUST003,Completed
+TXN020,2025-02-01 14:15:00,340.00,Purchase,GameStop,Central,CUST012,Completed
